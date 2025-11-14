@@ -9,6 +9,8 @@ mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/universit
   .then(() => console.log('MongoDB Connected'))
   .catch((err) => console.log('Error:', err));
 
+mongoose.set('bufferTimeoutMS', 30000);
+
 const universities = [
   {
     name: 'Manipal University',
